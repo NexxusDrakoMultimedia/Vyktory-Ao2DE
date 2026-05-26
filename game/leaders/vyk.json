@@ -1,0 +1,16 @@
+{
+	Rulers: [
+		{
+			Name: "Pyra Drake",
+			ImageID: "vyk_pyradrake",
+			
+			BornDay: 31,
+			BornMonth: 03,
+			BornYear: 1996,
+			
+			ReignYear: 2014,
+		},
+	],
+	
+	Age_of_History: Rulers
+}

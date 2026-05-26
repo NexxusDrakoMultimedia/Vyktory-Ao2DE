@@ -1,0 +1,8 @@
+{
+	Name: "Vyktory Mod",
+	Description: "This mod adds the former Australian micronation of the Commonwealth of Vyktory!",
+	
+	Tags: [ "Civilizations", "Leaders" ],
+	
+	ChangeNote: "Second release - Tag and logo fixes.",
+}
